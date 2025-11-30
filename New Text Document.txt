@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Food Supply: Challenges & Solutions</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+            line-height: 1.6;
+        }
+        header {
+            background: #2c7da0;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            padding: 20px;
+            margin: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #2c7da0;
+        }
+        .stats-box {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .card {
+            flex: 1;
+            min-width: 200px;
+            background: #e7f5ff;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid #b6dff5;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c7da0;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>The Global Food Supply: Challenges and Solutions</h1>
+    <p>Exploring the complex web of food production, distribution, and sustainability</p>
+</header>
+
+<section>
+    <h2>The Scale of the Challenge</h2>
+    <div class="stats-box">
+        <div class="card">
+            <h3>10B</h3>
+            <p>World population by 2050</p>
+        </div>
+        <div class="card">
+            <h3>60%</h3>
+            <p>Increase in food production required (FAO)</p>
+        </div>
+        <div class="card">
+            <h3>800M</h3>
+            <p>People still undernourished (UN)</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Food Waste: A Hidden Crisis</h2>
+    <p>One-third of all food produced is wasted — enough to feed 2 billion people.</p>
+    <ul>
+        <li><b>Production Stage:</b> Losses during harvesting & processing</li>
+        <li><b>Distribution:</b> Transport & storage inefficiencies</li>
+        <li><b>Retail Level:</b> Store policies & consumer preferences</li>
+        <li><b>Consumer Waste:</b> Household disposal in wealthy nations</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Malnutrition & Food Distribution Inequity</h2>
+    <p><b>India:</b> 60 million underweight children → 3% GDP loss due to reduced productivity.</p>
+    <p><b>Amartya Sen’s Insight:</b> Famines often occur due to distribution failures, not lack of food.</p>
+</section>
+
+<section>
+    <h2>The Future of Food Supply</h2>
+    <ul>
+        <li><b>Integrated Innovation:</b> Tech + policy + education</li>
+        <li><b>Circular Economy:</b> Turning waste into resources</li>
+        <li><b>Climate-Smart Agriculture:</b> Sustainable farming practices</li>
+    </ul>
+</section>
+
+<footer>
+    <p>Created by: 2400032090 - N. Gowrinadh | 2400031609 - N. Deepak Naidu | 2400030022 - Sk. Khaja Bhaaai</p>
+</footer>
+
+</body>
+</html>
